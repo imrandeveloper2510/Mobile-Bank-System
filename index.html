@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="src/">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="phone" id="loginpart">
+        <div class=" phone border">
+            <h2> MSF Wallet</h2>
+        </div>
+        <h3>Mobile Number</h3>
+        <input type="text" placeholder="01XXXXXXXXX" id="InputNumber">
+        <h3>PIN</h3>
+        <input type="password" placeholder="ENTER YOUR PIN" id="InputPIN">
+
+        <button class=" button" id="LoginBTN">Login</button>
+        <div class="error" id="error" hidden>
+            Wrong Information
+        </div>
+    </div>
+
+    <div class="phoneone" id="dashboardpart" hidden>
+        <div class=" phone borderone">
+
+            <h6>Imran</h6>
+            <div class="current">
+                <p>Current Balance</p>
+                <h1 id="currentamount">100</h1>
+            </div>
+        </div>
+        <div class="addmoney">
+            <b>
+                <p> (+) Add Money</p>
+            </b>
+            <input type="text" placeholder="Enter Amount" id="addmoneyinput">
+            <button id="addmoneybtn"> Add Money</button>
+
+        </div>
+        <div class="addmoney">
+            <b>
+                <p> (-) Cash Out</p>
+            </b>
+            <input type="text" placeholder="Cash Out" id="CashoutInput">
+            <button id="CashoutBtn"> Cash Out</button>
+
+        </div>
+
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+
+
+
+
+
+
+
+</html>
